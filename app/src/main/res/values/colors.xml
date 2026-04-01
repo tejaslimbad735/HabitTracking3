@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Light Mode Card Colors -->
+    <color name="quote_card_bg">#E3F2FD</color>
+    <color name="quote_text_color">#1976D2</color>
+    <color name="tip_card_bg">#F1F8E9</color>
+    <color name="tip_text_color">#388E3C</color>
+</resources>

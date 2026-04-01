@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">HabitTracking3</string>
+    <string name="date_label">Date: %1$s</string>
+    <string name="habit_notes_title">%1$s Notes</string>
+    <string name="error_habit_not_found">Error: Habit not found</string>
+    <string name="add_note">Add Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="note_hint">Enter your note here...</string>
+    <string name="note_deleted">Note deleted</string>
+    <string name="add">Add</string>
+    <string name="update">Update</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="quote_format">\"%1$s\"</string>
+    <string name="level_progress_format">%1$d/%2$d completions to next level</string>
+    <string name="reminder_format">Reminder: %1$s</string>
+    <string name="no_reminder">No reminder set</string>
+    <string name="keep_going_badges">Keep going to earn badges!</string>
+    <string name="habit_options">Habit Options</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="delete_habit">Delete Habit</string>
+    <string name="delete_confirmation">Are you sure you want to delete \'%1$s\'?</string>
+    <string name="habit_updated">Habit updated</string>
+    <string name="name_empty_error">Name cannot be empty</string>
+    <string name="habit_deleted">Habit deleted</string>
+    <string name="add_new_habit">Add New Habit</string>
+    <string name="light_mode_enabled">Light Mode Enabled</string>
+    <string name="dark_mode_enabled">Dark Mode Enabled</string>
+
+    <string name="streak_format">🔥 %1$d Day Streak</string>
+    <string name="reminder_icon_format">⏰ %1$s</string>
+    <string name="progress_days_format">%1$d / %2$d days completed</string>
+    <string name="badge_bronze">Bronze (7 Day Streak)</string>
+    <string name="badge_silver">Silver (30 Day Streak)</string>
+    <string name="badge_gold">Gold (100 Day Streak)</string>
+    <string name="level_beginner">Level 1: Beginner</string>
+    <string name="level_consistent">Level 2: Consistent</string>
+    <string name="level_advanced">Level 3: Advanced</string>
+    <string name="level_master">Level 4: Master</string>
+</resources>

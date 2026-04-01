@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HabitTracking3" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <item name="colorPrimary">#D0BCFF</item>
+        <item name="colorPrimaryVariant">#381E72</item>
+        <item name="colorOnPrimary">#381E72</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">#CCC2DC</item>
+        <item name="colorSecondaryVariant">#332D41</item>
+        <item name="colorOnSecondary">#332D41</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+    </style>
+</resources>
